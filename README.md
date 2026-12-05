@@ -32,6 +32,17 @@ NEXT_PUBLIC_WHATSAPP_NUMBER=6281200000000
 
 ---
 
+## Deploy ke GitHub Pages
+
+Proyek ini sudah dikonfigurasi untuk *static export* (`output: "export"`) dan dilengkapi workflow otomatis di `.github/workflows/deploy.yml`:
+
+1. Buka repository di GitHub: **Settings → Pages**.
+2. Pada bagian **Build and deployment → Source**, pilih **GitHub Actions**.
+3. (Opsional) Jika ingin mengatur nomor WhatsApp produksi tanpa mengubah kode, tambahkan Repository Variable `NEXT_PUBLIC_WHATSAPP_NUMBER` di **Settings → Secrets and variables → Actions → Variables**.
+4. Setiap push ke branch `main` (atau lewat tombol **Run workflow** di tab **Actions**) akan otomatis membangun dan mempublikasikan situs ke `https://alifarda126.github.io/NalarDigital/`.
+
+---
+
 ## Perintah Pengembangan & Kualitas Kode
 
 | Perintah | Deskripsi |

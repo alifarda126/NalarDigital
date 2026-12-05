@@ -1,6 +1,7 @@
 "use client";
 
 import { useState } from "react";
+import { withBasePath } from "@/lib/asset-path";
 import type { PortfolioItem } from "@/types/portfolio";
 
 function DualPhones({
@@ -63,7 +64,7 @@ export function PortfolioMockup({ item }: { item: PortfolioItem }) {
       <div className="relative aspect-video w-full overflow-hidden rounded-xl border border-brand-muted/70 bg-brand-navy">
         {/* eslint-disable-next-line @next/next/no-img-element */}
         <img
-          src={item.imageAssetPath}
+          src={withBasePath(item.imageAssetPath)}
           alt={`Preview visual ${item.name}`}
           onError={() => setImageBroken(true)}
           className="h-full w-full object-cover transition-transform duration-500 ease-[cubic-bezier(0.22,1,0.36,1)] group-hover:scale-[1.03]"

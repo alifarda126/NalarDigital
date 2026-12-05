@@ -2,6 +2,7 @@
 
 import { useState } from "react";
 import { DEFAULT_PORTFOLIOS } from "@/data/homepage";
+import { withBasePath } from "@/lib/asset-path";
 import type { PortfolioItem } from "@/types/portfolio";
 import { OrganicPetalAccent } from "./EditorialIllustrations";
 import { PlatformIcon } from "./PlatformIcon";
@@ -16,7 +17,7 @@ function ClientMark({ item }: { item: PortfolioItem }) {
       <div className="flex h-7 items-center">
         {/* eslint-disable-next-line @next/next/no-img-element */}
         <img
-          src={item.clientLogoPath}
+          src={withBasePath(item.clientLogoPath)}
           alt={item.clientName}
           onError={() => setLogoBroken(true)}
           className="h-6 max-w-[120px] object-contain"

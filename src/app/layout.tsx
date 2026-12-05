@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import { Open_Sans, Rubik } from "next/font/google";
+import { withBasePath } from "@/lib/asset-path";
 import "./globals.css";
 
 const rubik = Rubik({
@@ -19,8 +20,8 @@ export const metadata: Metadata = {
   description:
     "Full-service digital agency berkonsep Build & Grow dengan pendekatan Insight-Driven Decision Making untuk UMKM dan perusahaan B2B.",
   icons: {
-    icon: "/images/brand/logo-nd-transparent.png",
-    apple: "/images/brand/logo-nd-transparent.png",
+    icon: withBasePath("/images/brand/logo-nd-transparent.png"),
+    apple: withBasePath("/images/brand/logo-nd-transparent.png"),
   },
 };
 

@@ -1,4 +1,5 @@
 import Image from "next/image";
+import { withBasePath } from "@/lib/asset-path";
 
 interface BrandLogoProps {
   variant?: "light" | "dark";
@@ -31,7 +32,7 @@ export function BrandLogo({
       className={`inline-flex items-center gap-2.5 select-none whitespace-nowrap ${className}`}
     >
       <Image
-        src="/images/brand/logo-nd-transparent.png"
+        src={withBasePath("/images/brand/logo-nd-transparent.png")}
         alt="Logo Nalar Digital"
         width={1024}
         height={526}

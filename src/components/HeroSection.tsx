@@ -1,6 +1,7 @@
 "use client";
 
 import Image from "next/image";
+import { withBasePath } from "@/lib/asset-path";
 import { useEffect, useState } from "react";
 import { Sparkles } from "lucide-react";
 import { HERO_HEADLINE, HERO_SUBCOPY, HERO_TAGLINE } from "@/data/homepage";
@@ -124,7 +125,7 @@ export function HeroSection({ onOpenContact }: HeroSectionProps) {
           <div className="relative overflow-hidden rounded-2xl border border-brand-muted bg-white p-1.5 shadow-[0_24px_60px_rgba(37,41,67,0.12)] transition-shadow duration-500 ease-[cubic-bezier(0.22,1,0.36,1)] hover:shadow-[0_28px_70px_rgba(58,78,251,0.18)]">
             <div className="relative overflow-hidden rounded-xl">
               <Image
-                src="/images/hero-team.jpg"
+                src={withBasePath("/images/hero-team.jpg")}
                 alt="Tim Nalar Digital berdiskusi merancang UI/UX dan pengembangan aplikasi"
                 width={1200}
                 height={900}
