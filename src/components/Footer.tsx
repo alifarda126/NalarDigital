@@ -136,7 +136,7 @@ export function Footer({ onSelectService, onOpenContact }: FooterProps) {
 
           <div className="flex items-center gap-3">
             <a
-              href="https://medium.com"
+              href="https://medium.com/@nalardigital1"
               target="_blank"
               rel="noopener noreferrer"
               aria-label="Nalar Digital di Medium"
@@ -148,7 +148,7 @@ export function Footer({ onSelectService, onOpenContact }: FooterProps) {
             </a>
 
             <a
-              href="https://www.linkedin.com"
+              href="https://www.linkedin.com/in/nalar-digital"
               target="_blank"
               rel="noopener noreferrer"
               aria-label="Nalar Digital di LinkedIn"
@@ -160,7 +160,7 @@ export function Footer({ onSelectService, onOpenContact }: FooterProps) {
             </a>
 
             <a
-              href="https://www.instagram.com"
+              href="https://www.instagram.com/nalar.hq?cnvx=Y2FpeGIyc3preTA2&utm_source=qr"
               target="_blank"
               rel="noopener noreferrer"
               aria-label="Nalar Digital di Instagram"
