@@ -27,7 +27,7 @@ Dikembangkan secara *remote-first* dari Malang oleh tim mahasiswa **D3 Teknologi
 Atur nomor WhatsApp tujuan melalui `.env.local` (salin dari `.env.example`) atau ubah langsung `DEFAULT_WHATSAPP_NUMBER` di `src/lib/whatsapp.ts`:
 
 ```env
-NEXT_PUBLIC_WHATSAPP_NUMBER=6281200000000
+NEXT_PUBLIC_WHATSAPP_NUMBER=62895395181263
 ```
 
 ---
