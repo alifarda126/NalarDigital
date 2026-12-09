@@ -3,7 +3,7 @@
  * Set NEXT_PUBLIC_WHATSAPP_NUMBER in .env.local (digits only with country code, e.g. 6281234567890)
  * or edit DEFAULT_WHATSAPP_NUMBER below.
  */
-export const DEFAULT_WHATSAPP_NUMBER = "6281200000000";
+export const DEFAULT_WHATSAPP_NUMBER = "62895395181263";
 
 export function getWhatsAppNumber(): string {
   const raw = process.env.NEXT_PUBLIC_WHATSAPP_NUMBER || DEFAULT_WHATSAPP_NUMBER;
